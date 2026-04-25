@@ -1,5 +1,5 @@
 # Glio-LLaMA-Vision
-Glio-LLaMA-Vision: A Robust Vision-Language Model for Molecular Status Prediction and Radiology Report Generation in Adult-Type Diffuse Gliomas
+npj Digital Medicine. "A robust vision language model for molecular status prediction and radiology report generation in adult-type diffuse gliomas"
 
 ## Preparations
 
@@ -142,6 +142,18 @@ pip install "git+https://github.com/salaniz/pycocoevalcap.git"
 pip install open_clip_torch==2.24.0 transformers==4.43.3
 
 pip install accelerate
+```
+
+# Citation
+If you find this repository useful in your research, please cite:
+```
+@article{park2026robust,
+  title={A robust vision language model for molecular status prediction and radiology report generation in adult-type diffuse gliomas},
+  author={Park, Yae Won and Kang, Myeongkyun and Ryu, Huiseung and Han, Kyunghwa and Sim, Yongsik and Park, Ji Eun and Chang, Jong Hee and Kim, Se Hoon and Lee, Seung-Koo and Park, Sang Hyun and others},
+  journal={npj Digital Medicine},
+  year={2026},
+  publisher={Nature Publishing Group UK London}
+}
 ```
 
 ## Acknowledgements
